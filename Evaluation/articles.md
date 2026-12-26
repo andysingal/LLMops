@@ -7,3 +7,7 @@
 - Stability and sensitivity:
   - Stability measures whether rephrasing a control without changing its meaning preserves the classification.
   - Sensitivity measures whether changing the control description in a way that should change the classification actually does so. 
+
+<img width="1083" height="509" alt="Screenshot 2026-12-26 at 6 16 23 PM" src="https://github.com/user-attachments/assets/5198ebf6-abfd-4ef5-91ee-aed0731c0718" />
+
+[observability](https://waleedusman.dev/projects/llm-evaluation-observability)
